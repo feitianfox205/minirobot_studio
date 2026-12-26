@@ -1,4 +1,4 @@
-# MiniRobot Studio V0.5.1 · 独立仿真与 SDK 版
+# MiniRobot Studio · 独立仿真与 SDK 版
 
 MiniRobot Studio 是独立运行的本地二维机器人仿真平台。它只负责仿真环境、机器人运动模型、激光雷达、地图编辑、碰撞检测和安全保护，并通过独立 SDK 向外部程序提供设备接口。
 
